@@ -3,17 +3,22 @@
 **Version 1.0 – Effective February 8, 2026**
 
 ---
-____________________________________________________
- /                                                    \
-|   _______ _____ _______  ______ __   _ _     _ _     |
-|      |      |      |    |_____| | \  | |     | |     |
-|      |    __|__    |    |     | |  \_| |_____| |_____|
-|                                                      |
-|    _______ _     _ _______ _______ _______           |
-|    |______ |_____| |______ |______    |              |
-|    ______| |     | |______ |______    |              |
- \____________________________________________________/
---
+
+```
+╔══════════════════════════════════════════════════════════════════════════════════╗
+║                                                                                  ║
+║   ████████╗██╗████████╗ █████╗ ███╗   ██╗██╗██╗   ██╗███╗   ███╗███████╗███████╗ ║
+║   ╚══██╔══╝██║╚══██╔══╝██╔══██╗████╗  ██║██║██║   ██║████╗ ████║██╔════╝██╔════╝ ║
+║      ██║   ██║   ██║   ███████║██╔██╗ ██║██║██║   ██║██╔████╔██║█████╗  ███████╗ ║
+║      ██║   ██║   ██║   ██╔══██║██║╚██╗██║██║██║   ██║██║╚██╔╝██║██╔══╝  ╚════██║ ║
+║      ██║   ██║   ██║   ██║  ██║██║ ╚████║██║╚██████╔╝██║ ╚═╝ ██║███████╗███████║ ║
+║      ╚═╝   ╚═╝   ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═══╝╚═╝ ╚═════╝ ╚═╝     ╚═╝╚══════╝╚══════╝ ║
+║                                                                                  ║
+║                S P R E A D S H E E T   S O F T W A R E                           ║
+║                                                                                  ║
+╚══════════════════════════════════════════════════════════════════════════════════╝
+```
+
 **THIS PROPRIETARY SOFTWARE LICENSE AGREEMENT (the "Agreement")** is a legal contract between **Rocky L. Oliver** ("Licensor," "Owner," "We," "Us," "Our"), an individual developer with email address `rockyoliver454@gmail.com`, and **You**, the individual, company, or legal entity ("Licensee," "You," "Your") obtaining, installing, accessing, or using the software known as "TitaniumSheet" (the "Software," "Program," "Application"). By downloading, installing, copying, accessing, or otherwise using the Software, You acknowledge that You have read this Agreement, understand it, and agree to be bound by its terms and conditions. If You do not agree to the terms of this Agreement, You are not authorized to use the Software and must immediately cease any use and destroy all copies of the Software in Your possession or control.
 
 **WHEREAS**, the Licensor is the sole and exclusive owner of all right, title, and interest in and to the TitaniumSheet software, including all intellectual property rights therein;

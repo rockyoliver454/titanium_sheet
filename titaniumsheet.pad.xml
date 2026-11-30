@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<XML_DIZ_INFO>
+  <MASTER_PAD_VERSION_INFO>
+    <MASTER_PAD_VERSION>4.0</MASTER_PAD_VERSION>
+    <MASTER_PAD_EDITOR>TitaniumSheet release script</MASTER_PAD_EDITOR>
+    <MASTER_PAD_INFO>Portable Application Description, or PAD for short, is a data set that is used by shareware authors to disseminate information to anyone interested in their software products. To find out more go to http://pad.asp-software.org</MASTER_PAD_INFO>
+  </MASTER_PAD_VERSION_INFO>
+  <Company_Info>
+    <Company_Name>Rocky L. Oliver</Company_Name>
+    <Address_1 />
+    <Address_2 />
+    <City_Town />
+    <State_Province />
+    <Zip_Postal_Code />
+    <Country>USA</Country>
+    <Company_WebSite_URL>https://github.com/rockyoliver454/titanium_sheet</Company_WebSite_URL>
+    <Contact_Info>
+      <Author_First_Name>Rocky</Author_First_Name>
+      <Author_Last_Name>Oliver</Author_Last_Name>
+      <Author_Email>rockyoliver454@gmail.com</Author_Email>
+      <Contact_First_Name>Rocky</Contact_First_Name>
+      <Contact_Last_Name>Oliver</Contact_Last_Name>
+      <Contact_Email>rockyoliver454@gmail.com</Contact_Email>
+    </Contact_Info>
+    <Support_Info>
+      <Sales_Email>rockyoliver454@gmail.com</Sales_Email>
+      <Support_Email>rockyoliver454@gmail.com</Support_Email>
+      <General_Email>rockyoliver454@gmail.com</General_Email>
+      <Sales_Phone />
+      <Support_Phone />
+      <General_Phone />
+      <Fax_Phone />
+    </Support_Info>
+  </Company_Info>
+  <Program_Info>
+    <Program_Name>TitaniumSheet</Program_Name>
+    <Program_Version>2.8.21</Program_Version>
+    <Program_Release_Month>11</Program_Release_Month>
+    <Program_Release_Day>30</Program_Release_Day>
+    <Program_Release_Year>2026</Program_Release_Year>
+    <Program_Cost_Dollars>0.00</Program_Cost_Dollars>
+    <Program_Cost_Other_Code>Free</Program_Cost_Other_Code>
+    <Program_Cost_Other />
+    <Program_Type>Installer</Program_Type>
+    <Program_Release_Status>Final</Program_Release_Status>
+    <Program_Install_Support>Automatic</Program_Install_Support>
+    <Program_OS_Support>WinXP, WinVista, Win7, Win8, Win8.1, Win10, Win11</Program_OS_Support>
+    <Program_Language>English</Program_Language>
+    <Program_Change_Info>Template gallery rebuilt with 13 live data templates (budget, loan amortization, gradebook, expense tracker, invoice, to-do, inventory, contacts, debt payoff planner, savings goal calculator, grade calculator, time sheet, mileage report), TSV/PSV file template support, unified Unix theme across viewport and animation editor.</Program_Change_Info>
+    <Program_Specific_Category>Science &amp; CAD</Program_Specific_Category>
+    <Program_Category_Class>Spreadsheet</Program_Category_Class>
+    <Program_System_Requirements>Windows XP or later, 800x600 display</Program_System_Requirements>
+    <File_Info>
+      <File_Size_Bytes>4336128</File_Size_Bytes>
+      <File_Size_K>4234</File_Size_K>
+      <File_Size_MB>4.14</File_Size_MB>
+    </File_Info>
+    <Expire_Info>
+      <Has_Expire_Info>N</Has_Expire_Info>
+      <Expire_Option />
+      <Expire_Count />
+      <Expire_Note />
+    </Expire_Info>
+    <File_Details>
+      <Filename_Versioned>TitaniumInstaller_2.8.21.exe</Filename_Versioned>
+      <Filename_Previous />
+      <Filename_Generic>TitaniumInstaller.exe</Filename_Generic>
+      <Filename_Long>TitaniumSheet Installer 2.8.21</Filename_Long>
+      <File_Version>2.8.21</File_Version>
+      <File_Release_Date>11/30/2026</File_Release_Date>
+      <File_Create_Date>11/30/2026</File_Create_Date>
+      <File_Password />
+      <File_Developer />
+      <File_Manufacturer />
+      <File_Copyright>Copyright (c) 2026 Rocky L. Oliver</File_Copyright>
+      <File_Description>TitaniumSheet - spreadsheet with live formulas, 3D viewport and template gallery</File_Description>
+      <File_Comments />
+      <File_Source />
+      <File_MD5Sum />
+      <File_CheckSum />
+      <File_Temp_Password />
+      <File_Help_URL>https://github.com/rockyoliver454/titanium_sheet</File_Help_URL>
+      <File_Download_URL>https://github.com/rockyoliver454/titanium_sheet/raw/main/TitaniumInstaller_2.8.21.exe</File_Download_URL>
+      <File_System_Requirements>Windows XP or later</File_System_Requirements>
+      <File_OS_Support>WinXP, WinVista, Win7, Win8, Win8.1, Win10, Win11</File_OS_Support>
+      <File_Type>application/exe</File_Type>
+      <File_Release_Status>Final</File_Release_Status>
+      <File_Install_Support>Automatic</File_Install_Support>
+      <File_Notes />
+      <File_Cost_Dollars>0.00</File_Cost_Dollars>
+      <File_Cost_Other_Code>Free</File_Cost_Other_Code>
+      <File_Cost_Other />
+      <File_Contact_First_Name>Rocky</File_Contact_First_Name>
+      <File_Contact_Last_Name>Oliver</File_Contact_Last_Name>
+      <File_Contact_Email>rockyoliver454@gmail.com</File_Contact_Email>
+      <File_Contact_Info />
+      <File_Manufacturer_Phone />
+      <File_Manufacturer_Fax />
+      <File_Manufacturer_Address_1 />
+      <File_Manufacturer_Address_2 />
+      <File_Manufacturer_City_Town />
+      <File_Manufacturer_State_Province />
+      <File_Manufacturer_Zip_Postal_Code />
+      <File_Manufacturer_Country />
+      <File_Manufacturer_WebSite_URL>https://github.com/rockyoliver454/titanium_sheet</File_Manufacturer_WebSite_URL>
+      <File_Support_Email>rockyoliver454@gmail.com</File_Support_Email>
+      <File_Support_Phone />
+      <File_Support_Fax />
+      <File_Support_Address_1 />
+      <File_Support_Address_2 />
+      <File_Support_City_Town />
+      <File_Support_State_Province />
+      <File_Support_Zip_Postal_Code />
+      <File_Support_Country />
+      <File_Support_WebSite_URL>https://github.com/rockyoliver454/titanium_sheet</File_Support_WebSite_URL>
+      <File_Sales_Email>rockyoliver454@gmail.com</File_Sales_Email>
+      <File_Sales_Phone />
+      <File_Sales_Fax />
+      <File_Sales_Address_1 />
+      <File_Sales_Address_2 />
+      <File_Sales_City_Town />
+      <File_Sales_State_Province />
+      <File_Sales_Zip_Postal_Code />
+      <File_Sales_Country />
+      <File_Sales_WebSite_URL>https://github.com/rockyoliver454/titanium_sheet</File_Sales_WebSite_URL>
+      <File_General_Email>rockyoliver454@gmail.com</File_General_Email>
+      <File_General_Phone />
+      <File_General_Fax />
+      <File_General_Address_1 />
+      <File_General_Address_2 />
+      <File_General_City_Town />
+      <File_General_State_Province />
+      <File_General_Zip_Postal_Code />
+      <File_General_Country />
+      <File_General_WebSite_URL>https://github.com/rockyoliver454/titanium_sheet</File_General_WebSite_URL>
+      <File_Author_First_Name>Rocky</File_Author_First_Name>
+      <File_Author_Last_Name>Oliver</File_Author_Last_Name>
+      <File_Author_Email>rockyoliver454@gmail.com</File_Author_Email>
+      <File_Author_Info />
+      <File_Author_Phone />
+      <File_Author_Fax />
+      <File_Author_Address_1 />
+      <File_Author_Address_2 />
+      <File_Author_City_Town />
+      <File_Author_State_Province />
+      <File_Author_Zip_Postal_Code />
+      <File_Author_Country />
+      <File_Author_WebSite_URL>https://github.com/rockyoliver454/titanium_sheet</File_Author_WebSite_URL>
+      <File_Source_URL>https://github.com/rockyoliver454/titanium_sheet</File_Source_URL>
+      <File_Image_URL>https://raw.githubusercontent.com/rockyoliver454/titanium_sheet/main/screen0.png</File_Image_URL>
+      <File_Icon_URL>https://raw.githubusercontent.com/rockyoliver454/titanium_sheet/main/icon32.ico</File_Icon_URL>
+    </File_Details>
+    <Web_Info>
+      <Application_URLs>
+        <Application_URL>https://github.com/rockyoliver454/titanium_sheet</Application_URL>
+        <Application_XML_File_URL>https://raw.githubusercontent.com/rockyoliver454/titanium_sheet/main/titaniumsheet.pad.xml</Application_XML_File_URL>
+      </Application_URLs>
+      <Download_URLs>
+        <Primary_Download_URL>https://github.com/rockyoliver454/titanium_sheet/raw/main/TitaniumInstaller_2.8.21.exe</Primary_Download_URL>
+        <Secondary_Download_URL />
+        <Additional_Download_URL_1 />
+        <Additional_Download_URL_2 />
+      </Download_URLs>
+    </Web_Info>
+    <Description>
+      <Description_English>TitaniumSheet is a Windows spreadsheet with live formulas (SUM, AVG, MIN, MAX, COUNT, SUMIF, COUNTIF and a math function library), multiple worksheets, CSV/TSV/PSV import and export, a 3D mesh viewport with sculpting and animation tools, and a template gallery with 13 ready-made data sheets.</Description_English>
+    </Description>
+    <Keywords>
+      <Keywords_English>spreadsheet, spreadsheet software, excel alternative, formulas, csv, tsv, psv, 3d viewport, mesh, templates</Keywords_English>
+    </Keywords>
+  </Program_Info>
+</XML_DIZ_INFO>

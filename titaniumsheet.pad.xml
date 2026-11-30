@@ -46,7 +46,7 @@
     <Program_Install_Support>Automatic</Program_Install_Support>
     <Program_OS_Support>WinXP, WinVista, Win7, Win8, Win8.1, Win10, Win11</Program_OS_Support>
     <Program_Language>English</Program_Language>
-    <Program_Change_Info>Template gallery rebuilt with 13 live data templates (budget, loan amortization, gradebook, expense tracker, invoice, to-do, inventory, contacts, debt payoff planner, savings goal calculator, grade calculator, time sheet, mileage report), TSV/PSV file template support, unified Unix theme across viewport and animation editor.</Program_Change_Info>
+    <Program_Change_Info>Bug fixes and improvements.</Program_Change_Info>
     <Program_Specific_Category>Science &amp; CAD</Program_Specific_Category>
     <Program_Category_Class>Spreadsheet</Program_Category_Class>
     <Program_System_Requirements>Windows XP or later, 800x600 display</Program_System_Requirements>
